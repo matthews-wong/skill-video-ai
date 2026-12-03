@@ -1,0 +1,98 @@
+[
+  {
+    "id": "claude-animation-skills",
+    "repo": "artemnovitckii/claude-animation-skills",
+    "author": "Artem Novitckii",
+    "title": "Claude Animation Skills",
+    "stack": "Claude Code · Three.js · HyperFrames",
+    "description": "Koleksi gaya animasi untuk Reels, termasuk rute 3D, diagram bongkar-pasang, grafik, dan stick figure.",
+    "exercise": "Jelaskan satu produk lewat diagram bongkar-pasang dengan label buatanmu.",
+    "topic": "3D & ilustrasi",
+    "github": "https://github.com/artemnovitckii/claude-animation-skills",
+    "guide": "https://medsos.ai.id/blog/review-claude-animation-skills/"
+  },
+  {
+    "id": "remotion",
+    "repo": "remotion-dev/skills",
+    "author": "Tim Remotion",
+    "title": "Remotion Agent Skills",
+    "stack": "React · Remotion",
+    "description": "Panduan resmi untuk menyusun komposisi video React, menata durasi, dan mengelola aset per adegan.",
+    "exercise": "Bikin template tiga kartu harga yang bisa diisi dengan data produkmu.",
+    "topic": "Motion graphics",
+    "github": "https://github.com/remotion-dev/skills",
+    "guide": "https://medsos.ai.id/blog/template-video-data-remotion/"
+  },
+  {
+    "id": "hyperframes",
+    "repo": "heygen-com/hyperframes",
+    "author": "HeyGen",
+    "title": "HyperFrames",
+    "stack": "HTML · CSS · MP4",
+    "description": "Editor video berbasis HTML dengan skill untuk merencanakan komposisi, motion, serta pengeditan footage.",
+    "exercise": "Ubah satu tangkapan layar produk menjadi demo fitur sepuluh detik.",
+    "topic": "Produksi & editing",
+    "github": "https://github.com/heygen-com/hyperframes",
+    "guide": "https://medsos.ai.id/blog/video-demo-produk-hyperframes/"
+  },
+  {
+    "id": "threejs",
+    "repo": "CloudAI-X/threejs-skills",
+    "author": "CloudAI-X",
+    "title": "Three.js Skills",
+    "stack": "Three.js · WebGL",
+    "description": "Referensi agent untuk materi, kamera, pencahayaan, model, dan teknik lain saat membangun adegan 3D.",
+    "exercise": "Atur satu shot produk 3D dan lihat dampak arah cahaya pada labelnya.",
+    "topic": "3D & ilustrasi",
+    "github": "https://github.com/CloudAI-X/threejs-skills",
+    "guide": "https://medsos.ai.id/blog/kamera-produk-threejs/"
+  },
+  {
+    "id": "manim",
+    "repo": "adithya-s-k/manim_skill",
+    "author": "Adithya S. K.",
+    "title": "Manim Skill",
+    "stack": "Python · Manim Community",
+    "description": "Skill untuk menjelaskan konsep lewat grafik, persamaan, dan transformasi geometri dengan Manim.",
+    "exercise": "Gambarkan kenapa persentase kenaikan bergantung pada nilai awal.",
+    "topic": "Video edukasi",
+    "github": "https://github.com/adithya-s-k/manim_skill",
+    "guide": "https://medsos.ai.id/blog/animasi-matematika-manim/"
+  },
+  {
+    "id": "lottie",
+    "repo": "diffusionstudio/lottie",
+    "author": "Diffusion Studio",
+    "title": "Lottie Agent Skill",
+    "stack": "Lottie JSON · Web",
+    "description": "Skill untuk membuat animasi Lottie dari brief seperti logo sting atau ikon. Hasil utamanya adalah aset animasi.",
+    "exercise": "Buat animasi ikon mikrofon untuk ditempatkan pada intro videomu.",
+    "topic": "Motion graphics",
+    "github": "https://github.com/diffusionstudio/lottie",
+    "guide": "https://medsos.ai.id/blog/lottie-untuk-video-ai/"
+  },
+  {
+    "id": "motion-graphics",
+    "repo": "imMamdouhaboammar/motion-graphics-skills",
+    "author": "Mamdouh Aboammar",
+    "title": "Motion Graphics Skills",
+    "stack": "HTML · HyperFrames",
+    "description": "Kumpulan skill untuk menyusun arahan visual, kinetic typography, motion 2D atau 3D, dan ekspor.",
+    "exercise": "Ubah satu kalimat menjadi kinetic typography dengan dua aksen saja.",
+    "topic": "Motion graphics",
+    "github": "https://github.com/imMamdouhaboammar/motion-graphics-skills",
+    "guide": "https://medsos.ai.id/blog/kinetic-typography-bahasa-indonesia/"
+  },
+  {
+    "id": "motion-video",
+    "repo": "unclejobs-ai/motion-video-skill",
+    "author": "unclejobs-ai",
+    "title": "Motion Video Production",
+    "stack": "Remotion · HyperFrames",
+    "description": "Workflow bertahap dari membaca referensi hingga menentukan gaya, memeriksa frame, dan merender.",
+    "exercise": "Buat tiga frame acuan untuk video produk dan tentukan apa yang harus lolos sebelum render.",
+    "topic": "Produksi & editing",
+    "github": "https://github.com/unclejobs-ai/motion-video-skill",
+    "guide": "https://medsos.ai.id/blog/contact-sheet-qa-video/"
+  }
+]
